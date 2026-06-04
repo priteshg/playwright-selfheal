@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+.features-gen/
+dist/
+.env
+
+# Visual regression — baselines/ is intentionally NOT ignored.
+# Baseline PNGs must be committed so CI can compare against them.
+# test-results/ (above) already covers the diff/actual artefacts from failures.

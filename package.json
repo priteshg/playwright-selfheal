@@ -1,0 +1,31 @@
+{
+  "name": "playwright-selfheal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playwright + TypeScript + playwright-bdd e-commerce test suite with self-healing locator foundation",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "bddgen":           "bddgen",
+    "test":             "playwright test",
+    "test:all":         "npm run bddgen && npm run test",
+    "test:smoke":       "cross-env TAGS=@smoke npm run test:all",
+    "test:regression":  "cross-env TAGS=@regression npm run test:all",
+    "test:auth":        "cross-env TAGS=@auth npm run test:all",
+    "test:checkout":    "cross-env TAGS=@checkout npm run test:all",
+    "test:headed":        "npm run bddgen && cross-env PWDEBUG=0 playwright test --headed --workers=1",
+    "test:debug":         "npm run bddgen && cross-env PWDEBUG=1 playwright test --headed --workers=1",
+    "test:visual":        "cross-env TAGS=@visual npm run bddgen && playwright test --project=visual-chromium",
+    "test:visual:update": "cross-env TAGS=@visual npm run bddgen && playwright test --project=visual-chromium --update-snapshots",
+    "report":             "playwright show-report"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^25.8.0",
+    "cross-env": "^7.0.3",
+    "playwright-bdd": "^8.3.0",
+    "typescript": "^5.8.0"
+  }
+}
