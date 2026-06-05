@@ -1,0 +1,82 @@
+[
+  {
+    "query": "add a scenario to features/checkout.feature for the rule that orders under $50 get a delivery charge added for non-Prime customers",
+    "should_trigger": true
+  },
+  {
+    "query": "this scenario in cart.feature is like 11 steps of click this, type that, press the button — rewrite it so it actually reads like a spec instead of a macro",
+    "should_trigger": true
+  },
+  {
+    "query": "ok i need to write gherkin for a password reset flow — user requests a reset, gets emailed a link, sets a new password. can you draft the feature file",
+    "should_trigger": true
+  },
+  {
+    "query": "we've got four almost-identical scenarios in login.feature for bad credentials (empty email, empty password, wrong password, unknown user). collapse them into one",
+    "should_trigger": true
+  },
+  {
+    "query": "write the .feature and the step definitions for subscribing to the newsletter from the footer — happy path plus an invalid-email case",
+    "should_trigger": true
+  },
+  {
+    "query": "review my new contact.feature — i'm pretty sure the Then steps are asserting css classes and a 200 response which feels like it's leaking implementation",
+    "should_trigger": true
+  },
+  {
+    "query": "the registration feature's Background logs a user in, but only two of the five scenarios actually need that. fix how the setup is structured",
+    "should_trigger": true
+  },
+  {
+    "query": "turn this acceptance criteria into proper scenarios: 'As a returning customer, items left in my cart should still be there after I log back in'",
+    "should_trigger": true
+  },
+  {
+    "query": "my step text is super page-specific, stuff like \"I click #submit_search on the products page\". make the steps reusable and domain-oriented",
+    "should_trigger": true
+  },
+  {
+    "query": "add coverage for the address-verification rule at checkout — the billing and shipping address shown should match what I registered with",
+    "should_trigger": true
+  },
+  {
+    "query": "login.feature is failing in CI — the 'sign in with valid credentials' scenario times out after 30s about 1 in 5 runs. dig into the flake and fix it",
+    "should_trigger": false
+  },
+  {
+    "query": "implement the CheckoutPage page object — I need locators for the address fields, the payment form, and a placeOrder() method",
+    "should_trigger": false
+  },
+  {
+    "query": "run npm run test:regression and tell me which scenarios came back red",
+    "should_trigger": false
+  },
+  {
+    "query": "write a vitest unit test for calculateDeliveryFee() covering the non-Prime branch and the free-shipping threshold",
+    "should_trigger": false
+  },
+  {
+    "query": "the checkout button doesn't have a stable selector — add a data-qa attribute to it in the app source so our tests can target it reliably",
+    "should_trigger": false
+  },
+  {
+    "query": "set up a github actions workflow that runs bddgen and the playwright suite on every pull request",
+    "should_trigger": false
+  },
+  {
+    "query": "the home page visual baseline changed after the header redesign — review the png diff and update the snapshot if it looks intentional",
+    "should_trigger": false
+  },
+  {
+    "query": "explain how the @smoke and @regression tag filtering works in playwright.config.ts and what the TAGS env var actually does",
+    "should_trigger": false
+  },
+  {
+    "query": "generate 200 fake users with faker so I can hammer the registration endpoint for a quick load test",
+    "should_trigger": false
+  },
+  {
+    "query": "export our existing Gherkin feature files into a nicely formatted PDF for the QA team's handbook",
+    "should_trigger": false
+  }
+]
